@@ -1,16 +1,27 @@
-## Hi there 👋
+# Halo, Aku Neng Keke 👋
 
-<!--
-**kekehoe/kekehoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ibu-ibu yang lagi belajar ngoding dari nol, sambil ngurus Cuci Helm Tiara di Depok.
+Suka ngoding ditemenin Kopi Kenangan ☕
 
-Here are some ideas to get you started:
+### 🌱 Lagi Belajar
+- HTML
+- CSS
+- JavaScript
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skill-ku
+![HTML](https://img.shields.io/badge/HTML-orange)
+![CSS](https://img.shields.io/badge/CSS-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
+![GitHub](https://img.shields.io/badge/GitHub-black)
+
+### 📊 Statistik GitHub-ku
+![Stats](https://github-readme-stats.vercel.app/api?username=kekehoe&show_icons=true&theme=radical)
+
+### 📫 Hubungi Aku
+- Instagram: [@nengkeke1](https://instagram.com/nengkeke1)
+- Bisnis: [@cucihelmtiara](https://instagram.com/cucihelmtiara)
+- Website: [cucihelmtiara](https://cucihelm.my.id/)
+
+---
+*Sedang belajar, pelan-pelan tapi jalan terus! ✨*
