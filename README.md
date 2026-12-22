@@ -24,4 +24,4 @@ Suka ngulik2 ga jelas ditemenin Kopi Kenangan ☕
 - Website: [cucihelmtiara](https://cucihelm.my.id/)
 
 ---
-*Sedang belajar, pelan-pelan tapi jalan terus! ✨*
+*Sedang belajar, pelan-pelan yang penting belajar aja terus dan ngopi! ngopi paste maksudnya..hehehe! ✨*
