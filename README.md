@@ -1,7 +1,7 @@
-# Halo, Aku Neng Keke 👋
+# Halo, Aku OmaNeng 👋
 
-Nenek-ne ek tanggung yang lagi belajar ngoding dari nol, sambil ngurus Cuci Helm Tiara di Depok.
-Suka ngoding ditemenin Kopi Kenangan ☕
+Nenek-nenek tanggung yang lagi belajar ngoding dari nol, sambil ngurus Cuci Helm Tiara di Depok.
+Suka ngulik2 ga jelas ditemenin Kopi Kenangan ☕
 
 ### 🌱 Lagi Belajar
 - HTML
