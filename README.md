@@ -19,7 +19,7 @@ Suka ngulik2 ga jelas ditemenin Kopi Kenangan ☕
 ![Stats](https://github-readme-stats.vercel.app/api?username=kekehoe&show_icons=true&theme=radical)
 
 ### 📫 Hubungi Aku
-- Tiktok: [@cucihelmtiara](https://tiktok.com/cucihelmtiara)
+- Tiktok: [@cucihelmtiara](https://www.tiktok.com/cucihelmtiara)
 - Instagram: [@cucihelmtiara](https://instagram.com/cucihelmtiara)
 - Website 1: [cucihelmtiara](https://cucihelm.my.id/)
 - Website 2: [cucihelmtiara](https://helmtiaradepok.my.id/) 
