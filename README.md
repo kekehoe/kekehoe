@@ -1,6 +1,6 @@
 # Halo, Aku Neng Keke 👋
 
-Ibu-ibu yang lagi belajar ngoding dari nol, sambil ngurus Cuci Helm Tiara di Depok.
+Nenek-ne ek tanggung yang lagi belajar ngoding dari nol, sambil ngurus Cuci Helm Tiara di Depok.
 Suka ngoding ditemenin Kopi Kenangan ☕
 
 ### 🌱 Lagi Belajar
@@ -19,7 +19,7 @@ Suka ngoding ditemenin Kopi Kenangan ☕
 ![Stats](https://github-readme-stats.vercel.app/api?username=kekehoe&show_icons=true&theme=radical)
 
 ### 📫 Hubungi Aku
-- Instagram: [@nengkeke1](https://instagram.com/nengkeke1)
+- Tiktok: [@cucihelmtiara](https://tiktok.com/cucihelmtiara)
 - Bisnis: [@cucihelmtiara](https://instagram.com/cucihelmtiara)
 - Website: [cucihelmtiara](https://cucihelm.my.id/)
 
